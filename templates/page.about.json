@@ -180,7 +180,7 @@
         "2aa0a286-06cf-44b7-b54d-99ab16c40743": {
           "type": "heading",
           "settings": {
-            "heading": "We're proud to say that we compost pretty much everything in our cafe.",
+            "heading": "We're proud to say that we compost pretty much everything we can in our cafe.",
             "heading_size": "h1"
           }
         },
@@ -222,14 +222,14 @@
         "3e4aa62b-d255-40fa-9330-bcd8447db4fd": {
           "type": "heading",
           "settings": {
-            "heading": "We use compostable bags for 12oz retail coffee sales",
+            "heading": "We use compostable bags",
             "heading_size": "h1"
           }
         },
         "6549c028-88c9-46c8-a2ae-8acd07a0d855": {
           "type": "text",
           "settings": {
-            "text": "<p>Simply remove the tin tie, and label, and feed the rest to your pet worms.  </p><p>We believe these bags are much better for the planet than plastic alternatives.</p>",
+            "text": "<p>That's right, all of our 12oz coffee bags are compostable in commercial compost operations. Check to see if your municipality can compost them.</p><p>If you have a robust hot compost tile at home: simply remove the tin tie, and label, and feed the rest to your pet worms. &nbsp;</p><p>We believe these bags are much better for the planet than plastic alternatives.&nbsp;</p>",
             "text_style": "body"
           }
         }
